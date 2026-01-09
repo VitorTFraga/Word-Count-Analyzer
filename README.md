@@ -1,7 +1,7 @@
-# Word Frequency Counter 📊
+# Word Count Analyzer 📊
 
 A command-line interface (CLI) tool built with Node.js that processes text files, counts word frequencies, and outputs the results to a specified directory. Developed as part of a study project with Alura.
----
+
 ## ✨ Features
 
 * **File Reading**: Efficiently reads `.txt` files from your local system.
@@ -19,11 +19,10 @@ A command-line interface (CLI) tool built with Node.js that processes text files
 
 1. **Clone the repository**:
    ```bash
-   git clone [https://github.com/your-username/your-repository-name.git](https://github.com/your-username/your-repository-name.git)
-
+   git clone https://github.com/VitorTFraga/Word-Count-Analyzer.git
 2. **Navigate to the project folder**:
     ```bash
-    cd your-repository-name
+    cd Word-Count-Analyzer
 
 3. **Install dependencies**:
     npm install
@@ -33,9 +32,11 @@ A command-line interface (CLI) tool built with Node.js that processes text files
 You can run the tool by providing the path to the text file and the destination folder for the results.
 
 * Commands & Options
-Option         Alias         Description
---text         `-t`          Required. The path to the source `.txt` file you want to analyze.
---destination  `-d`          Required. The directory path where the result will be saved.
+
+   |Option|Alias|Description|
+   |------|-----|-----------|
+   |--text|`-t`|Required. The path to the source `.txt` file you want to analyze.|
+   |--location|  `-d` | Required. The directory path where the result will be saved.|
 
 * Execution Example:
 `node src/cli.js -t files/texto-web.txt -d result`
@@ -47,7 +48,7 @@ src/cli.js: The main entry point that handles user input and logic flow.
 files/: A directory to store your input text files.
 
 result/: A output directory of your choice for the analysis reports.
----
+
 ## 📧 Contact
 
 If you have any questions, suggestions, or feedback about the project, you can find me here:
